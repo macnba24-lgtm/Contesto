@@ -1,12 +1,12 @@
 {
- "aggiornato": 1796305788693,
+ "aggiornato": 1796373277868,
  "fonti": [
   {
    "nome": "ANSA",
    "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
    "ok": true,
-   "letti": 40,
-   "nuovi": 40,
+   "letti": 39,
+   "nuovi": 29,
    "errore": null
   },
   {
@@ -14,7 +14,7 @@
    "url": "https://www.ansa.it/sito/ansait_rss.xml",
    "ok": true,
    "letti": 40,
-   "nuovi": 38,
+   "nuovi": 25,
    "errore": null
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.rainews.it/rss/esteri",
    "ok": true,
    "letti": 41,
-   "nuovi": 15,
+   "nuovi": 16,
    "errore": null
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.repubblica.it/rss/esteri/rss2.0.xml",
    "ok": true,
    "letti": 25,
-   "nuovi": 19,
+   "nuovi": 10,
    "errore": null
   },
   {
@@ -45,8 +45,8 @@
    "nome": "Il Sole 24 Ore",
    "url": "https://www.ilsole24ore.com/rss/mondo.xml",
    "ok": true,
-   "letti": 10,
-   "nuovi": 10,
+   "letti": 9,
+   "nuovi": 8,
    "errore": null
   },
   {
@@ -70,7 +70,7 @@
    "url": "https://www.agi.it/estero/rss",
    "ok": true,
    "letti": 20,
-   "nuovi": 15,
+   "nuovi": 9,
    "errore": null
   },
   {
@@ -78,7 +78,7 @@
    "url": "https://www.tgcom24.mediaset.it/rss/mondo.xml",
    "ok": true,
    "letti": 30,
-   "nuovi": 27,
+   "nuovi": 14,
    "errore": null
   },
   {
@@ -110,7 +110,7 @@
    "url": "https://www.internazionale.it/sitemaps/rss.xml",
    "ok": true,
    "letti": 94,
-   "nuovi": 94,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -126,15 +126,15 @@
    "url": "https://www.editorialedomani.it/rss",
    "ok": true,
    "letti": 100,
-   "nuovi": 46,
+   "nuovi": 35,
    "errore": null
   },
   {
    "nome": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "letti": 33,
-   "nuovi": 25,
+   "letti": 38,
+   "nuovi": 22,
    "errore": null
   },
   {
@@ -142,23 +142,23 @@
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
    "letti": 45,
-   "nuovi": 31,
+   "nuovi": 32,
    "errore": null
   },
   {
    "nome": "New York Times",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "ok": true,
-   "letti": 53,
-   "nuovi": 16,
+   "letti": 57,
+   "nuovi": 12,
    "errore": null
   },
   {
    "nome": "Washington Post",
    "url": "https://feeds.washingtonpost.com/rss/world",
    "ok": true,
-   "letti": 16,
-   "nuovi": 11,
+   "letti": 13,
+   "nuovi": 2,
    "errore": null
   },
   {
@@ -166,7 +166,7 @@
    "url": "https://feeds.npr.org/1004/rss.xml",
    "ok": true,
    "letti": 10,
-   "nuovi": 6,
+   "nuovi": 4,
    "errore": null
   },
   {
@@ -182,7 +182,7 @@
    "url": "https://moxie.foxnews.com/google-publisher/world.xml",
    "ok": true,
    "letti": 25,
-   "nuovi": 10,
+   "nuovi": 6,
    "errore": null
   },
   {
@@ -197,17 +197,17 @@
    "nome": "DW",
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "ok": true,
-   "letti": 149,
-   "nuovi": 28,
+   "letti": 147,
+   "nuovi": 18,
    "errore": null
   },
   {
    "nome": "France 24",
    "url": "https://www.france24.com/en/rss",
-   "ok": false,
-   "letti": 0,
-   "nuovi": 0,
-   "errore": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "letti": 24,
+   "nuovi": 24,
+   "errore": null
   },
   {
    "nome": "Euronews",
@@ -270,7 +270,7 @@
    "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
    "ok": true,
    "letti": 25,
-   "nuovi": 14,
+   "nuovi": 9,
    "errore": null
   },
   {
@@ -286,7 +286,7 @@
    "url": "https://www.cgtn.com/subscribe/rss/section/world.xml",
    "ok": true,
    "letti": 50,
-   "nuovi": 24,
+   "nuovi": 29,
    "errore": null
   },
   {
@@ -302,7 +302,7 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=world",
    "ok": true,
    "letti": 30,
-   "nuovi": 30,
+   "nuovi": 22,
    "errore": null
   },
   {
@@ -310,7 +310,7 @@
    "url": "https://blackagendareport.com/rss.xml",
    "ok": true,
    "letti": 10,
-   "nuovi": 1,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -326,7 +326,7 @@
    "url": "https://orinocotribune.com/feed/",
    "ok": true,
    "letti": 12,
-   "nuovi": 6,
+   "nuovi": 7,
    "errore": null
   },
   {
@@ -342,7 +342,7 @@
    "url": "https://breakthroughnews.org/feed/",
    "ok": true,
    "letti": 8,
-   "nuovi": 5,
+   "nuovi": 7,
    "errore": null
   },
   {
@@ -374,7 +374,7 @@
    "url": "https://consortiumnews.com/feed/",
    "ok": true,
    "letti": 10,
-   "nuovi": 4,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -382,7 +382,7 @@
    "url": "https://theintercept.com/feed/?lang=en",
    "ok": true,
    "letti": 20,
-   "nuovi": 4,
+   "nuovi": 2,
    "errore": null
   },
   {
@@ -390,7 +390,7 @@
    "url": "https://www.dropsitenews.com/feed",
    "ok": true,
    "letti": 20,
-   "nuovi": 2,
+   "nuovi": 4,
    "errore": null
   },
   {
@@ -398,7 +398,7 @@
    "url": "https://www.declassifieduk.org/feed/",
    "ok": true,
    "letti": 10,
-   "nuovi": 1,
+   "nuovi": 0,
    "errore": null
   },
   {
@@ -422,7 +422,7 @@
    "url": "https://www.commondreams.org/feeds/feed.rss",
    "ok": true,
    "letti": 30,
-   "nuovi": 2,
+   "nuovi": 1,
    "errore": null
   },
   {
@@ -430,7 +430,7 @@
    "url": "https://responsiblestatecraft.org/feed/",
    "ok": true,
    "letti": 30,
-   "nuovi": 2,
+   "nuovi": 5,
    "errore": null
   },
   {
@@ -438,7 +438,7 @@
    "url": "https://news.antiwar.com/feed/",
    "ok": true,
    "letti": 10,
-   "nuovi": 6,
+   "nuovi": 7,
    "errore": null
   },
   {
@@ -446,7 +446,7 @@
    "url": "https://www.theamericanconservative.com/feed/",
    "ok": true,
    "letti": 10,
-   "nuovi": 4,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -454,7 +454,7 @@
    "url": "https://ilmanifesto.it/feed",
    "ok": true,
    "letti": 50,
-   "nuovi": 50,
+   "nuovi": 42,
    "errore": null
   },
   {
@@ -470,15 +470,15 @@
    "url": "https://www.lindipendente.online/feed/",
    "ok": true,
    "letti": 10,
-   "nuovi": 10,
+   "nuovi": 7,
    "errore": null
   },
   {
    "nome": "L'AntiDiplomatico",
    "url": "https://www.lantidiplomatico.it/rss.php",
    "ok": true,
-   "letti": 116,
-   "nuovi": 25,
+   "letti": 118,
+   "nuovi": 17,
    "errore": null
   }
  ]
