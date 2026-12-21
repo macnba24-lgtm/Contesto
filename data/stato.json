@@ -1,20 +1,20 @@
 {
- "aggiornato": 1797813783683,
+ "aggiornato": 1797837122135,
  "fonti": [
   {
    "nome": "ANSA",
    "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
    "ok": true,
-   "letti": 22,
-   "nuovi": 0,
+   "letti": 25,
+   "nuovi": 5,
    "errore": null
   },
   {
    "nome": "ANSA",
    "url": "https://www.ansa.it/sito/ansait_rss.xml",
    "ok": true,
-   "letti": 39,
-   "nuovi": 4,
+   "letti": 38,
+   "nuovi": 5,
    "errore": null
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.rainews.it/rss/esteri",
    "ok": true,
    "letti": 41,
-   "nuovi": 2,
+   "nuovi": 4,
    "errore": null
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.repubblica.it/rss/esteri/rss2.0.xml",
    "ok": true,
    "letti": 25,
-   "nuovi": 0,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -45,7 +45,7 @@
    "nome": "Il Sole 24 Ore",
    "url": "https://www.ilsole24ore.com/rss/mondo.xml",
    "ok": true,
-   "letti": 10,
+   "letti": 9,
    "nuovi": 0,
    "errore": null
   },
@@ -54,7 +54,7 @@
    "url": "https://www.ilfattoquotidiano.it/feed/",
    "ok": true,
    "letti": 25,
-   "nuovi": 0,
+   "nuovi": 12,
    "errore": null
   },
   {
@@ -70,7 +70,7 @@
    "url": "https://www.agi.it/estero/rss",
    "ok": true,
    "letti": 20,
-   "nuovi": 0,
+   "nuovi": 1,
    "errore": null
   },
   {
@@ -94,7 +94,7 @@
    "url": "https://www.open.online/feed/",
    "ok": true,
    "letti": 12,
-   "nuovi": 0,
+   "nuovi": 6,
    "errore": null
   },
   {
@@ -110,7 +110,7 @@
    "url": "https://www.internazionale.it/sitemaps/rss.xml",
    "ok": true,
    "letti": 4,
-   "nuovi": 0,
+   "nuovi": 2,
    "errore": null
   },
   {
@@ -126,7 +126,7 @@
    "url": "https://www.editorialedomani.it/rss",
    "ok": true,
    "letti": 100,
-   "nuovi": 6,
+   "nuovi": 5,
    "errore": null
   },
   {
@@ -134,7 +134,7 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
    "letti": 22,
-   "nuovi": 0,
+   "nuovi": 11,
    "errore": null
   },
   {
@@ -142,15 +142,15 @@
    "url": "https://www.theguardian.com/world/rss",
    "ok": true,
    "letti": 45,
-   "nuovi": 9,
+   "nuovi": 18,
    "errore": null
   },
   {
    "nome": "New York Times",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "ok": true,
-   "letti": 57,
-   "nuovi": 1,
+   "letti": 58,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -166,7 +166,7 @@
    "url": "https://feeds.npr.org/1004/rss.xml",
    "ok": true,
    "letti": 10,
-   "nuovi": 1,
+   "nuovi": 0,
    "errore": null
   },
   {
@@ -190,7 +190,7 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
    "letti": 25,
-   "nuovi": 7,
+   "nuovi": 16,
    "errore": null
   },
   {
@@ -198,7 +198,7 @@
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "ok": true,
    "letti": 135,
-   "nuovi": 4,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -206,7 +206,7 @@
    "url": "https://www.france24.com/en/rss",
    "ok": true,
    "letti": 24,
-   "nuovi": 1,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -214,7 +214,7 @@
    "url": "https://www.euronews.com/rss",
    "ok": true,
    "letti": 50,
-   "nuovi": 2,
+   "nuovi": 11,
    "errore": null
   },
   {
@@ -222,7 +222,7 @@
    "url": "https://www.politico.eu/feed/",
    "ok": true,
    "letti": 10,
-   "nuovi": 0,
+   "nuovi": 5,
    "errore": null
   },
   {
@@ -230,7 +230,7 @@
    "url": "https://www.middleeasteye.net/rss",
    "ok": true,
    "letti": 20,
-   "nuovi": 1,
+   "nuovi": 0,
    "errore": null
   },
   {
@@ -246,7 +246,7 @@
    "url": "https://kyivindependent.com/news-archive/rss/",
    "ok": true,
    "letti": 15,
-   "nuovi": 2,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -254,7 +254,7 @@
    "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
    "ok": true,
    "letti": 20,
-   "nuovi": 8,
+   "nuovi": 19,
    "errore": null
   },
   {
@@ -262,7 +262,7 @@
    "url": "https://www.scmp.com/rss/91/feed",
    "ok": true,
    "letti": 50,
-   "nuovi": 11,
+   "nuovi": 24,
    "errore": null
   },
   {
@@ -270,15 +270,15 @@
    "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
    "ok": true,
    "letti": 25,
-   "nuovi": 2,
+   "nuovi": 3,
    "errore": null
   },
   {
    "nome": "TASS",
    "url": "https://tass.com/rss/v2.xml",
    "ok": true,
-   "letti": 57,
-   "nuovi": 8,
+   "letti": 64,
+   "nuovi": 13,
    "errore": null
   },
   {
@@ -286,7 +286,7 @@
    "url": "https://www.cgtn.com/subscribe/rss/section/world.xml",
    "ok": true,
    "letti": 50,
-   "nuovi": 0,
+   "nuovi": 19,
    "errore": null
   },
   {
@@ -302,7 +302,7 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=world",
    "ok": true,
    "letti": 30,
-   "nuovi": 0,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -342,7 +342,7 @@
    "url": "https://breakthroughnews.org/feed/",
    "ok": true,
    "letti": 8,
-   "nuovi": 0,
+   "nuovi": 2,
    "errore": null
   },
   {
@@ -374,7 +374,7 @@
    "url": "https://consortiumnews.com/feed/",
    "ok": true,
    "letti": 10,
-   "nuovi": 0,
+   "nuovi": 1,
    "errore": null
   },
   {
@@ -413,7 +413,7 @@
    "nome": "Democracy Now!",
    "url": "https://www.democracynow.org/democracynow.rss",
    "ok": true,
-   "letti": 40,
+   "letti": 36,
    "nuovi": 0,
    "errore": null
   },
@@ -446,7 +446,7 @@
    "url": "https://www.theamericanconservative.com/feed/",
    "ok": true,
    "letti": 10,
-   "nuovi": 1,
+   "nuovi": 3,
    "errore": null
   },
   {
@@ -470,15 +470,15 @@
    "url": "https://www.lindipendente.online/feed/",
    "ok": true,
    "letti": 10,
-   "nuovi": 0,
+   "nuovi": 1,
    "errore": null
   },
   {
    "nome": "L'AntiDiplomatico",
    "url": "https://www.lantidiplomatico.it/rss.php",
    "ok": true,
-   "letti": 114,
-   "nuovi": 2,
+   "letti": 112,
+   "nuovi": 1,
    "errore": null
   }
  ]
